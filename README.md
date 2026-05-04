@@ -75,13 +75,7 @@ npm run dev
 | `GET` | `/api/diagnosis/history` | Fetch user's diagnostic history |
 | `POST` | `/api/admin/train` | Trigger ML model retraining |
 
----
 
-## 📸 Screenshots
-
-*(Add your screenshots here to showcase the premium glassmorphic design!)*
-
----
 
 ## 🤝 Contributing
 
