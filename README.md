@@ -1,11 +1,22 @@
 # 🏥 MediIntel AI: Intelligent Medical Diagnosis & Analysis
 
-![MediIntel AI Banner](https://img.shields.io/badge/AI-Medical_Diagnosis-blueviolet?style=for-the-badge&logo=mediamarkt)
+[![AI-Medical Diagnosis](https://img.shields.io/badge/AI-Medical_Diagnosis-blueviolet?style=for-the-badge&logo=mediamarkt)](https://github.com/UmedAli123/MediIntel_AI)
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+[![YouTube Demo](https://img.shields.io/badge/▶_Watch_Demo-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=tyWshUeNt7o)
 
 **MediIntel AI** is a cutting-edge, end-to-end medical diagnosis system that leverages Natural Language Processing (NLP) and Machine Learning to provide accurate disease predictions based on patient symptoms. Featuring a premium glassmorphic interface and Explainable AI (XAI), it bridges the gap between complex medical data and user-friendly health insights.
+
+---
+
+## 🎬 Project Demo
+
+> Watch the full walkthrough of MediIntel AI in action:
+
+[![MediIntel AI - Project Demo](https://img.youtube.com/vi/tyWshUeNt7o/maxresdefault.jpg)](https://www.youtube.com/watch?v=tyWshUeNt7o)
+
+> 🔗 **[▶ Watch on YouTube](https://www.youtube.com/watch?v=tyWshUeNt7o)**
 
 ---
 
@@ -75,7 +86,7 @@ npm run dev
 | `GET` | `/api/diagnosis/history` | Fetch user's diagnostic history |
 | `POST` | `/api/admin/train` | Trigger ML model retraining |
 
-
+---
 
 ## 🤝 Contributing
 
@@ -90,3 +101,4 @@ This project is licensed under the MIT License.
 ---
 
 Developed with ❤️ by [Umed Ali](https://github.com/UmedAli123)
+
